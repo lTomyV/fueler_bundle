@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+      <link rel="stylesheet" href="reset.css" type="text/css">
+      <link rel="stylesheet" href="style.css" type="text/css">
+  
+      <script src="nui://game/ui/jquery.js" type="text/javascript"></script>
+      <script type="text/javascript" src="https://cdn.canvasjs.com/canvasjs.min.js"></script>
+  
+      <title>SHOP</title>
+  </head>
+  
+  <body>
+      <div id="container" class="unselectable">
+        <div id="insideContainer">
+          <div id="header">
+            <div id="headerLogo"></div>
+            <div id="headerUser">
+              <div id="userName" style="text-align: right; top: 90%;">
+                {user}
+              </div>
+              <button id="logoutButton" class="closeBtn">Logout</button>
+            </div>
+            <div id="headerTitle">STATION NAME</div>
+          </div>
+          <div id="content">
+            <div id="gasTanks">
+              <div id="gasLevel">
+                <div class="fuel-container">
+                  <div class="fuel-level" id="fuelLevel"></div>
+                  <div class="fuel-text"><div id="fuelPercentaje">Z%</div><br/><div id="fuelLiters" style="font-size: 0.9vw">Y/X</div></div>
+                </div>              
+              </div>
+              <div id="tanksTier">
+                <text id="gasTankTierText">Tanks Tier</text>
+                <div id="upgradeTanks">
+                  <button id="upgradeTanksButton" class="my-btn-class-46">⬆️$10000</button>
+                </div>
+                <div id="gasTankTierRectangles">
+                  <div id="tier1" class="gasTankTier" style="background-color: rgb(67, 158, 49);"></div>
+                  <div id="tier2" class="gasTankTier"></div>
+                  <div id="tier3" class="gasTankTier"></div>
+                  <div id="tier4" class="gasTankTier"></div>
+                  <div id="tier5" class="gasTankTier"></div>
+                  <div id="tier6" class="gasTankTier"></div>
+                </div>
+              </div>
+              <div id="pumpPrices">
+                <div id="pumpPriceTitle">Pump Price per Liter</div>
+                <input id="pumpPriceInput" class="webflow-style-input" type="number" step="1" min="1" max="999">
+              </div>
+            </div>
+            <div id="fuelRequests">
+              <div id="fuelRequestsHeader">
+                Your Fuel Requests
+              </div>
+              <div id="fuelRequestsRectangles">
+                <div class="grid">
+                  <div id="requestId" class="column">
+                    <div class="header">ID</div>
+                    <!-- <div class="cell">1</div> -->
+  
+                  </div>
+                  <div id="requestStatus" class="column">
+                    <div class="header">Status</div>
+                    <!-- <div class="cell">11/12/23</div> -->
+  
+                  </div>
+                  <div id="requestAmount"class="column">
+                    <div class="header">Liters</div>
+                    <!-- <div class="cell">5000</div> -->
+                    
+                  </div>
+                  <div id="requestBudget"class="column">
+                    <div class="header">Budget</div>
+                    <!-- <div class="cell">$15000</div> -->
+                    
+                  </div>
+                  <div id="cancelRequest"class="column">
+                    <div class="header">Manage</div>
+                    <!-- <div class="cell"><button requestId="1" class="closeBtn cancelRequestBtn" style="height: 20px;">CANCEL</button></div> -->
+                  </div>
+                </div>
+              </div> 
+            </div>
+            <div id="balanceContainer">
+              <div id="balanceTitle">Balance</div>
+              <div id="balanceAmount">$0.000.000</div>
+              <button id="withdrawBalanceButton" class="closeBtn" style="background-color: rgb(67, 158, 49);">Withdraw</button>
+            </div>
+            <div id="requestForm">
+              <div id="requestFuelBudget">
+                  BUDGET
+                  <input id="requestFuelBudgetInput" class="requestFuelInput" type="number" step="1" min="1" value="100">
+              </div>
+              <div id="requestFuelLiters">
+                  LITERS
+                  <input id="requestFuelLitersInput" class="requestFuelInput" type="number" step="1" min="1" value="5">
+              </div>
+              <div id="requestFuelBtnContainer">
+                <button id="requestFuelButton" class="closeBtn" style="left: 33%; top: 5%; height: 20px; background-color: goldenrod;">Request Fuel</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script src="./index.js" type="text/javascript"></script>
+  </body>
+</html>

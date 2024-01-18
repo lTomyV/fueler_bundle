@@ -1,0 +1,531 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap');
+
+.unselectable {
+    user-select: none;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#container {
+    background-color: #000000;
+    position: absolute;
+    width: 60%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border-style: solid;
+    border-radius: 2%;
+}
+
+#insideContainer {
+    position: inherit;
+    width: 98%;
+    height: 96%;
+    background-color: rgba(153, 153, 153, 0.943);
+    top: 2%;
+}
+
+#header {
+    position: inherit;
+    width: 100%;
+    height: 15%;
+    background-color: rgba(35, 40, 89, 1);
+    top: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#headerLogo {
+    /* Add the logo at the total left side of the header */
+    position: inherit;
+    width: 10%;
+    height: 90%;
+    background-image: url("img/logo.webp");
+    /* Adjust the background image size to the container */
+    background-size: 90% 90%;
+    background-repeat: no-repeat;
+    background-position: center;
+    left: 2%;
+}
+
+#headerUser {
+    position: inherit;
+    width: 20%;
+    height: 90%;
+    font-size: 1.0vw;
+    color: white;
+    line-height: 2.5vw;
+    right: 2%;
+    font-weight: bold;
+}
+
+.closeBtn {
+    position: inherit;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    border-radius: 500px;
+    transition-property: background-color,border-color,color,box-shadow,filter;
+    transition-duration: .3s;
+    border: 1px solid transparent;
+    text-transform: uppercase;
+    white-space: normal;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    background-color: #d71e1e;
+    height: 30%;
+    width: 40%;
+    right: -5%;
+    top: 65%;
+}
+
+.closeBtn:hover{
+    transform: scale(1.04);
+    background-color: #e02121;
+}
+
+#headerTitle {
+    /* Make the text underline, bold and bigger */
+    position: inherit;
+    top: 25%;
+    width: 50%;
+    height: 60%;
+    font-size: 1.5vw;
+    color: white;
+    text-align: center;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#content {
+    position: inherit;
+    width: 100%;
+    height: 85%;
+    top: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#gasTanks {
+    position: inherit;
+    width: 50%;
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    right: 0%;
+}
+
+#gasLevel {
+    width: 15%;
+    height: 44%;
+    border-style: solid;
+    position: inherit;
+    right: 5%;
+    top: 5%;
+    border: #000000 3px solid;
+    border-radius: 2%;
+}
+
+#tanksTier {
+    width: 65%;
+    height: 20%;
+    background-color: rgba(35, 40, 89, 1);
+    border-style: solid;
+    position: inherit;
+    left: 5%;
+    top: 5%;
+    border-radius: 2%;
+}
+
+#gasTankTierRectangles {
+    position: inherit;
+    top: 40%;
+    width: 100%;
+    height: 55%;
+    /*background-color: rgb(20, 230, 125);*/
+    border-style: solid;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: row;
+}
+
+.gasTankTier {
+    position: relative;
+    margin-left: 2%;
+    width: 14%;
+    height: 40%;
+    background-color: rgb(110, 110, 110);
+    top: 25%;
+    text-align: center;
+    
+}
+
+#gasTankTierText {
+    /* Make the text bold and bigger, and set it on the center */
+    position: inherit;
+    width: 40%;
+    height: 100%;
+    font-size: 1.3vw;
+    color: white;
+    left: 25%;
+    text-align: left;
+    line-height: 2.5vw;
+    font-weight: bold;
+
+}
+
+#upgradeTanks {
+    position: inherit;
+    width: 30%;
+    height: 30%;
+    top: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    right: 5%;
+}
+
+.my-btn-class-46 {
+    height: 100%;
+    width: 100%;
+    position: relative; 
+    display: inline-block;
+    text-align: center; 
+    color: rgb(0, 0, 0);
+    text-transform: uppercase; 
+    overflow: hidden; 
+    z-index: 1; 
+    cursor: pointer;
+    border-radius: 10px; 
+    box-sizing: border-box; 
+    transition-property: color; 
+    transition-duration: 0.5s; 
+    border: 1px solid rgb(63, 134, 49); 
+    background-color: rgb(255, 255, 255);
+}
+
+.my-btn-class-46:focus {
+outline: none;
+}
+
+.my-btn-class-46::before {
+    content: ""; 
+    position: absolute; 
+    inset: 0px; 
+    background: rgb(67, 158, 49); 
+    transform: scaleX(0); 
+    transform-origin: 0px 50%; 
+    transition-property: transform; 
+    transition-duration: 0.5s; 
+    transition-timing-function: ease-out; 
+    z-index: -1;
+}
+
+.my-btn-class-46:hover {
+    color: white;
+}
+
+.my-btn-class-46:hover::before {
+    transform: scaleX(1); transition-timing-function: cubic-bezier(0.45, 1.64, 0.47, 0.66);
+}
+
+#pumpPrices {
+    width: 65%;
+    height: 20%;
+    background-color: rgba(35, 40, 89, 1);
+    border-style: solid;
+    position: inherit;
+    left: 5%;
+    top: 30%;
+    border-radius: 2%;
+    align-items: center;
+    justify-content: center;
+}
+
+#pumpPriceTitle {
+    position: inherit;
+    width: 100%;
+    height: 100%;
+    font-size: 1.3vw;
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+/*======= GAS TANK LEVEL =============*/
+.fuel-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #dc9d4f;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  color: white;
+  font-size: 24px;
+}
+
+.fuel-level {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background-color: #ab6f2a;
+  transition: height 0.5s ease; /* Animación de cambio de altura */
+}
+
+.fuel-text {
+  position: absolute;
+  text-align: center;
+}
+
+#pumpPriceInput {
+    position: inherit;
+    width: 20%;
+    height: 30%;
+    font-size: 1.2vw;
+    top: 75%;
+    align-items: center;
+    justify-content: center;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+    background-color: rgba(35, 40, 89, 1);
+}
+
+#fuelRequests {
+    position: inherit;
+    width: 90%;
+    height: 35%;
+    left: 5%;
+    top: 60%;
+    background-color: rgb(207, 207, 207);
+}
+
+#fuelRequestsHeader {
+    position: inherit;
+    width: 100%;
+    height: 23%;
+    background-color: rgba(35, 40, 89, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    /* Make the text bigger and bold */
+    font-size: 1.3vw;
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+#fuelRequestsRectangles {
+    position: inherit;
+    width: 100%;
+    height: 77%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    top: 23%;
+}
+
+/*====================================================================================
+======================                GRID                ============================
+======================================================================================*/
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  height: 100%;
+  width: 100%;
+  overflow-y: scroll;
+}
+
+.column {
+  flex: 0 0 calc(20% - 2px);
+  display: flex;
+  flex-direction: column;
+  margin: 1px;
+}
+
+.header {
+  background-color: #f2f2f2;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+.cell {
+  background-color: #f9f9f9;
+  padding: 10%;
+  height: 5%;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+#balanceContainer {
+    position: inherit;
+    width: 40%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    left: 5%;
+    top: 12%;
+    background-color: rgba(35, 40, 89, 1);
+    border-radius: 2%;
+}
+
+#balanceTitle {
+    position: inherit;
+    width: 40%;
+    height: 100%;
+    font-size: 1.3vw;
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+    left: 15%;
+}
+
+#balanceAmount {
+    position: inherit;
+    width: 40%;
+    height: 100%;
+    top: 50%;
+    left: 15%;
+    font-size: 1.3vw;
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+#withdrawBalanceButton {
+    position: inherit;
+    width: 40%;
+    height: 35%;
+    top: 30%;
+    right: 5%;
+    font-size: 1.3vw;
+    color: white;
+    line-height: 1.6vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+#requestForm {
+    position: inherit;
+    width: 40%;
+    height: 20%;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+    left: 5%;
+    top: 30%;
+    border-radius: 2%;
+    background-color: rgba(35, 40, 89, 1);
+}
+
+#requestFuelBtnContainer {
+    position: inherit;
+    width: 100%;
+    height: 20%;
+    top: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#requestFuelBudget {
+    position: inherit;
+    width: 40%;
+    height: 50%;
+    font-size: 1.2vw;
+    top: 20%;
+    align-items: center;
+    justify-content: center;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+#requestFuelLiters {
+    position: inherit;
+    width: 40%;
+    height: 50%;
+    font-size: 1.2vw;
+    top: 20%;
+    align-items: center;
+    justify-content: center;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    color: white;
+    line-height: 2.5vw;
+    font-weight: bold;
+    text-align: center;
+}
+
+.requestFuelInput {
+    font-size: 1vw;
+    width: 80%;
+    text-align: center;
+    font-weight: bold;
+}
